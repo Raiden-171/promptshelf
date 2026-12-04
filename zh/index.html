@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PromptShelf:保存、整理并插入 AI 提示词</title>
+<meta name="description" content="侧边栏浏览器扩展,一键保存、搜索并插入 AI 提示词。仅本地存储,无需账号,无跟踪。Pro 为一次性付费。" />
+<link rel="canonical" href="https://raiden-171.github.io/promptshelf/zh/" />
+<link rel="alternate" hreflang="en" href="https://raiden-171.github.io/promptshelf/" />
+<link rel="alternate" hreflang="es" href="https://raiden-171.github.io/promptshelf/es/" />
+<link rel="alternate" hreflang="pt" href="https://raiden-171.github.io/promptshelf/pt/" />
+<link rel="alternate" hreflang="fr" href="https://raiden-171.github.io/promptshelf/fr/" />
+<link rel="alternate" hreflang="de" href="https://raiden-171.github.io/promptshelf/de/" />
+<link rel="alternate" hreflang="ja" href="https://raiden-171.github.io/promptshelf/ja/" />
+<link rel="alternate" hreflang="ko" href="https://raiden-171.github.io/promptshelf/ko/" />
+<link rel="alternate" hreflang="zh" href="https://raiden-171.github.io/promptshelf/zh/" />
+<link rel="alternate" hreflang="ru" href="https://raiden-171.github.io/promptshelf/ru/" />
+<link rel="alternate" hreflang="hi" href="https://raiden-171.github.io/promptshelf/hi/" />
+<link rel="alternate" hreflang="ar" href="https://raiden-171.github.io/promptshelf/ar/" />
+<link rel="alternate" hreflang="tr" href="https://raiden-171.github.io/promptshelf/tr/" />
+<link rel="alternate" hreflang="id" href="https://raiden-171.github.io/promptshelf/id/" />
+<link rel="alternate" hreflang="x-default" href="https://raiden-171.github.io/promptshelf/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PromptShelf" />
+<meta property="og:title" content="PromptShelf:保存、整理并插入 AI 提示词" />
+<meta property="og:description" content="侧边栏浏览器扩展,一键保存、搜索并插入 AI 提示词。仅本地存储,无需账号,无跟踪。Pro 为一次性付费。" />
+<meta property="og:url" content="https://raiden-171.github.io/promptshelf/zh/" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta name="twitter:card" content="summary" />
+<link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../zh/">PromptShelf</a>
+<nav class="langs" aria-label="Languages">
+<a href="../" hreflang="en" lang="en">English</a>
+<a href="../es/" hreflang="es" lang="es">Espa&#241;ol</a>
+<a href="../pt/" hreflang="pt" lang="pt">Portugu&#234;s</a>
+<a href="../fr/" hreflang="fr" lang="fr">Fran&#231;ais</a>
+<a href="../de/" hreflang="de" lang="de">Deutsch</a>
+<a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+<a href="../ko/" hreflang="ko" lang="ko">한국어</a>
+<a href="../zh/" hreflang="zh" lang="zh" aria-current="page">中文</a>
+<a href="../ru/" hreflang="ru" lang="ru">Русский</a>
+<a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a>
+<a href="../ar/" hreflang="ar" lang="ar">العربية</a>
+<a href="../tr/" hreflang="tr" lang="tr">T&#252;rk&#231;e</a>
+<a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+</nav></div></header>
+<main class="wrap">
+<section class="hero"><h1>AI 提示词,一键即达</h1><p class="lead">在你常用的 AI 聊天中保存、整理、搜索并插入提示词。所有数据都留在你的设备上。</p>
+<h2 class="small">安装</h2><p class="btns">
+<!-- PLACEHOLDER CHROME_STORE_URL: set in tools/config.json and re-run build.ps1 -->
+<span class="btn disabled" data-placeholder="CHROME_STORE_URL">Chrome (即将推出)</span>
+<!-- PLACEHOLDER EDGE_ADDONS_URL: set in tools/config.json and re-run build.ps1 -->
+<span class="btn disabled" data-placeholder="EDGE_ADDONS_URL">Edge (即将推出)</span>
+<!-- PLACEHOLDER FIREFOX_AMO_URL: set in tools/config.json and re-run build.ps1 -->
+<span class="btn disabled" data-placeholder="FIREFOX_AMO_URL">Firefox (即将推出)</span>
+<!-- PLACEHOLDER GUMROAD_PRO_URL: set in tools/config.json and re-run build.ps1 -->
+<span class="btn pro disabled" data-placeholder="GUMROAD_PRO_URL">获取 Pro (Gumroad) (即将推出)</span>
+</p></section>
+<section><h2>功能介绍</h2><ul>
+<li>在侧边栏中用文件夹、标签和搜索管理提示词。</li>
+<li>通过小表单填写 {{变量}},然后插入或复制提示词。</li>
+<li>为 ChatGPT、Claude、Gemini、Copilot、Perplexity、DeepSeek、Kimi 和 Mistral Le Chat 设计。</li>
+</ul></section>
+<section class="cols">
+<div class="card"><h2>免费版</h2><ul>
+<li>30 条提示词和 3 个文件夹</li>
+<li>搜索和标签</li>
+<li>带填写表单的 {{变量}}</li>
+<li>插入或复制</li>
+<li>JSON 导入与导出</li>
+<li>英文入门包</li>
+<li>深色模式和从右到左排版支持</li>
+</ul></div><div class="card pro"><h2>Pro 版</h2><ul>
+<li>提示词和文件夹不限量</li>
+<li>链式提示词(多步骤)</li>
+<li>每条提示词的版本历史</li>
+<li>每日自动备份文件</li>
+<li>键盘面板 (Ctrl+Shift+K)</li>
+</ul></div></section>
+<section><h2>价格</h2><p class="price"><span dir="ltr">USD 9</span> / <span dir="ltr">USD 12</span></p><p>一次性付费,无订阅。前 30 天发布价 9 美元,之后 12 美元。付款由 Gumroad 处理。</p></section>
+<section><h2>常见问题</h2>
+<details><summary>PromptShelf 会把我的数据发送到别处吗?</summary><p>不会。提示词保存在浏览器本地。没有账号、分析或跟踪。</p></details>
+<details><summary>如何获得 Pro?</summary><p>在 Gumroad 购买,然后在扩展中输入收到的许可证密钥。密钥会通过 Gumroad 验证。</p></details>
+<details><summary>这是订阅吗?</summary><p>不是。Pro 是一次性购买。</p></details>
+<details><summary>界面支持哪些语言?</summary><p>13 种语言。翻译由机器辅助完成,尚待母语者审校,欢迎提出修改意见。</p></details>
+</section>
+</main>
+<footer class="wrap foot"><p><a href="../zh/privacy/">隐私</a> &#183; 翻译由机器辅助完成,尚待母语者审校。</p></footer>
+</body></html>
